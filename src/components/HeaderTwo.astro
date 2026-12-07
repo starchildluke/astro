@@ -1,0 +1,52 @@
+---
+import SVG from '../components/SVG.astro';
+const {title, className, hrColor} = Astro.props;
+---
+
+<style>
+  
+  header {
+    --logo-size: 4em;
+      min-height: var(--logo-size);
+      display: flex;
+      flex-direction: row;
+  }
+
+  header h2 {
+    margin-bottom: 0.5rem;
+  }
+
+  nav ul li {
+    margin: 0 1rem 0 0;
+  }
+
+  .header-text {
+    margin-left: 1rem;
+  }
+
+</style>
+
+<header>
+  <SVG height="4em" width="4em" />
+  <div class="header-text">
+  <div>
+    { Astro.url.pathname == '/' ?
+      <h1 class="h1__home">{title}</h1>
+      :
+      <h2 class="h2__home">Luke Davis</h2>
+    }
+  </div>
+    <nav aria-label="site navigation">
+      <ul>
+        <li><a class={className} href="/">home</a></li>
+        <li><a class={className} href="/about/">about</a></li>
+        <li><a class={className} href="/posts/">posts</a></li>
+        <li><a class={className} href="/morsels/">morsels</a></li>
+        <li><a class={className} href="/jardim/">jardim</a></li>
+        <li><a class={className} href="/music/">music</a></li>
+        <li><a class={className} href="/misc/">misc</a></li>
+        <li><a class={className} href="/support/">support</a></li>
+      </ul>
+    </nav>
+  </div>
+  </header>

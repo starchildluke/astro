@@ -15,12 +15,11 @@ tags:
 - Probably Overthinking It by Allen B. Downey
 - A milk frother
 - A £15 voucher (converted to a £15 Nintendo eShop voucher)
+- Monitor arm
+- Phone tripod
 
 ## What I got for myself
 
 - Wii U
 - Google TV Streamer (4K)
-
-## What I might get for myself
-
-- Sea of Stars (Switch 2)
+- Xenoblade Chronicles 3 (Switch)

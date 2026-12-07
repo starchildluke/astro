@@ -6,7 +6,7 @@ pubDate: '17 Nov 2026'
 tags: ["music", "gaming", "film", "Prince"]
 ---
 
-Here is my media log (mlog) for November 2026.
+Here is my media log (mlog) for November 2026. There's a lot of TV in here which is rare for me!
 
 ## Movies
 
@@ -17,6 +17,15 @@ Here is my media log (mlog) for November 2026.
 * Pokémon: The Mastermind of Mirage Pokémon
 * Mortal Kombat: The Journey Begins
 * Super Street Fighter IV
+
+## TV
+
+* The Resident (last few episodes of S1 and half of S2)
+* Criminal Minds
+* Fresh Prince
+* The Saint
+* Knight Rider
+* CSI: New York
 
 ## Games
 

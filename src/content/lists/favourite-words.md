@@ -164,6 +164,11 @@ _adj_.
 <li>contemptible (used as a term of abuse).</li>
 </ol>
 
+## obstreperous
+/əbˈstrɛp(ə)rəs/
+
+_adj_. noisy, unruly, and stubbornly resistant to control or restraint.
+
 ## opprobrium
 /ə-ˈprō-brē-əm/
 
@@ -188,6 +193,11 @@ _n_.
 /pʌɡˈneɪʃəs/
 
 _adj_. eager or quick to argue, quarrel, or fight.
+
+## recalcitrance
+/rɪˈkalsɪtr(ə)n(t)s/
+
+_n_. the state of being stubbornly uncooperative or disobedient
 
 ## scion
 /ˈsaɪən/

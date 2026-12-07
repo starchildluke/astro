@@ -1,0 +1,82 @@
+---
+import FormattedDate from '../components/FormattedDate.astro';
+import { getCollection } from 'astro:content';
+
+let allMusic = await getCollection('music');
+let sortedMusic = allMusic.sort((a, b) => new Date(b.data.pubDate) - new Date(a.data.pubDate));
+---
+
+<style>
+
+	.post-listing {
+		gap: 0.4rem;
+		padding: 0.8rem 0;
+		border-bottom: solid 1px #bababa;
+	}
+
+	ul li:last-child {
+		border: none;
+	}
+
+	.tag {
+	    font-size: 0.8rem;
+	    border-radius: 5px;
+	    margin: 0.25rem 0.3rem 0.25rem 0.1rem;
+	    padding: 0.1rem 0.4rem;
+	    display: ruby;
+	  }
+
+	.tag[data-tag="morsels"] {
+	  background: rgba(96, 117, 16, 0.1);
+	  border: 1px solid #607510;
+	}
+
+	.tag[data-tag="posts"] {
+	  background: rgba(229, 93, 60, 0.1);
+	  border: 1px solid rgb(229, 93, 60);
+	}
+
+	.tag[data-tag="release-notes"] {
+	  background: rgba(93, 60, 229, 0.1);
+	  border: 1px solid rgb(93, 60, 229);
+	}
+
+	.tag[data-tag="recortes"] {
+	  background: rgba(86, 86, 86, 0.1);
+	  border: 1px solid #565656;
+	}
+
+	.tag[data-tag="lists"] {
+	  background: rgba(242, 17, 86, 0.1);
+	  border: 1px solid rgb(242, 17, 86);
+	}
+
+	@media only screen and (max-width:480px) {
+
+	    #latest {
+	      margin-top: var(--space-lg);
+	    }
+
+	    .tag {
+			font-size: var(--font-size-xs);
+			border-radius: 5px;
+			margin: 0.25rem 0.3rem 0.25rem 0.1rem;
+			padding: 0.1rem 0.4rem;
+			display: ruby;
+		}
+	}
+	
+</style>
+
+<section id="latest">
+	<h2 class="h3__style">Latest album</h2>
+	<ul class="post-list">
+		{sortedMusic.slice(0,1).map((post) => (
+		<li class="post-listing">
+			<div><a href={`/${post.collection}/${post.id}/`}><Fragment set:html={post.data.title} /></a> <span class="tag" data-tag={post.collection}>{post.collection}</span></div>
+			<span class="publish-date"><FormattedDate date={post.data.pubDate} /></span>
+		</li>
+		))}
+		<li class="post-listing"><a href="/all-posts-notes/">Read all of my posts & notes →</a></li>
+	</ul>
+</section>
