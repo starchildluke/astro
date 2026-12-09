@@ -2,7 +2,7 @@
 title: 'not everything is connected'
 description: 'mostly gaps, few bridges'
 published: true
-pubdate: '24 Nov 2026'
+pubDate: '24 Nov 2026'
 tags:
   - blogging
 ---
