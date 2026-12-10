@@ -1,8 +1,8 @@
 ---
 title: 'My sixth trip to Lisbon'
 description: "I spent 4 nights in Lisbon from 21st–25th November 2026. Here's how it went."
-published: true
-pubDate: '30 Nov 2026'
+published: false
+pubDate: '09 Dec 2026'
 tags: ['birthday', 'Lisbon', 'architecture']
 ---
 
@@ -18,9 +18,15 @@ I settled in, went out for dinner, came back, watched TV, and went to bed.
 
 ## Saturday - Sábado
 
-The plan was to go shopping in Chiado, do the Pokémon GO Community Day event, then go to see Sporting vs. <span lang="pt">Serra</span> in the VIP section again. But fatigue got to me and I skipped the first part and just chilled in my room with a few of my presents from my sister that I'd brought and my cards. I made my way to the stadium, ate a Burger King for the first time in 24 years (it was better than when I was a kid and even then it wasn't as good as childhood McDonald's so this was a vast improvement and—spoiler alert—no food poisoning this time!), and then made my way to the Silver Seats.
+The plan was to go shopping in Chiado, do the Pokémon GO Community Day event, then go to see Sporting vs. <span lang="pt">Serra</span> in the VIP section again. Despite torrential rain, I managed to get to Chiado, walk through Armazéns do Chiado, and then use shunpo to get into Tapas and Friends for lunch. This is where I finally tried bacalhau in the form of pastéis de bacalhau and they were heavenly. I'm used to eating salted cod having grown up eating saltfish but this managed to be less salty and retain that rich, moreish flavour.
 
-I was one of the first people there and drank in the empty but beautiful stadium before people started filing in. Apparently I was in someone's seat so had to move (I didn't argue because there were empty seats around with it being a cup match against a 3rd division team) and watched Sporting win 3–0. I spent much of the second half walking around the VIP area, mentally pretending that I owned the club to enhance the experience. As far as birthday's go, it was pretty awesome and I got lucky that they played on my birthday again (they played Olympiakos in the Champions League in 2017 and that's what started my support of the club).
+Once the rain settled, I decided to go back out, get some notebooks from Muji, walk around H&M looking for an Evangelion t-shirt for my son (no dice), and went back home for a little rest before the big match.
+
+I got to the stadium with about 30 mins before kick off. The VIP section I got tickets for was brand new and it was breathtaking.
+
+The first half was fun but neither team scored. Then the floodgates opened in the second half and the atmosphere enhanced the experience for me. Cool seats, great venue, a free glass of iced tea? What more could I want on the day before my birthday? Oh yeah, a shiny Pokémon outside of Community Day hours (it appeared while I was at the stadium).
+
+I got home by about 8pm and chilled until midnight and wished myself a happy birthday.
 
 <figure>
 	<a href="/images/sporting-match-full.jpg">
@@ -28,14 +34,6 @@ I was one of the first people there and drank in the empty but beautiful stadium
 	</a>
 	<figcaption>Sporting pre-match. Click the image for the full res version.</figcaption>
 </figure>
-
-I left about 10 minutes before the end with the results effectively sealed, got the Metro home, and got back to the hotel with no problems. Except what was I gonna eat for birthday dinner? I didn't fancy Artigiano again. No, had to pace myself there and try different things. I walked around and had 3 options:
-
-1. Fancy Restaurant #1
-2. Fancy Restaurant #2
-3. The Eatery Formerly Known As Pizza Wizard
-
-Well, readers, Fancy Restaurant #1 didn't seem to be open for customers anymore (I had my birthday dinner there in 2018) so I opted for Fancy Restaurant #2 which was Anarchia, a spot I visited in 2023. For some reason, the three waitresses who served me didn't seem pleased to be working so the vibe wasn't as nice as I wanted it to be. But I had a nice spaghetti bolognese and yet another tiramisu since there was no cake on the menu. A good meal was had. Back to the hotel and winding down for the vestiges of my 36th birthday.
 
 ## Sunday - Domingo
 
