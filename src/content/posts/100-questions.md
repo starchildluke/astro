@@ -1,6 +1,6 @@
 ---
 title: '100 Questions'
-description: "Today, I realised that I'm trying to compete with teams of writers."
+description: "And 100 answers"
 published: true
 pubDate: '20 Dec 2026'
 tags: ["blogging", "writing", "the Internet"]
