@@ -9,13 +9,14 @@ interface Props {
   pubDate: string;
   canonicalURL: string | any;
   robotsTag: string;
+  albumCover: string;
 }
 
-const { title, metaTitle, description, pubDate, robotsTag, canonicalURL = Astro.url } = Astro.props;
+const { title, metaTitle, description, pubDate, robotsTag, albumCover, canonicalURL = Astro.url } = Astro.props;
 
 ---
 <html lang="en-GB">
-  <BaseHead {title} {metaTitle} {description} {canonicalURL} {robotsTag}/>
+  <BaseHead {title} {metaTitle} {description} {canonicalURL} {robotsTag} {albumCover}/>
   <body>
     <main>
       <slot />
