@@ -1,0 +1,79 @@
+---
+// COMPONENTS
+
+import WinterLayout from '../layouts/WinterLayout.astro';
+import {Content as WinterFlakes} from '../data/winter-posts.mdx';
+
+// METADATA VARIABLES
+
+let title = 'Winteral altar';
+let description = 'This is my digital winter altar.';
+
+---
+
+<style>
+
+  :root {
+    --fulvous: #0f66df;
+    --tigers-eye: #094da7;
+    --hunyadi-yellow:   #5790f0;
+    --licorice: #0a479c;
+    --deeper-hunyadi-yellow:    #3b80f1;
+    --clovers-yarn: #e7effb;
+    --roastery: #190664;
+    --buried-lust: #270081;
+  }
+
+  body {
+    color: var(--licorice);
+  }
+
+  :global(a) {
+    text-decoration: none;
+  }
+  
+  body {
+    margin: 4rem;
+    background: var(--clovers-yarn);
+    display: flex;
+    align-items: normal;
+  }
+
+  h1, h3 {
+    color: var(--licorice);
+  }
+
+  img {
+    border: 1rem ridge var(--deeper-hunyadi-yellow);
+  }
+
+  img[src*="gif"] {
+    image-rendering: pixelated;
+  }
+
+  #equinox {
+    transition: font-weight 1s;
+  }
+
+  #equinox:hover {
+    color: var(--roastery);
+    font-weight: 900;
+  }
+
+  .winter-flakes {
+    font-size: var(--space-lg);
+  }
+
+</style>
+
+<WinterLayout title={title} description={description} robotsTag='noindex, nofollow'>
+    <h1>Winter</h1>
+      <section class="space-lg"><p>The <span id="equinox">winter equinox</span> occurred on <time>Mon, 21 Dec 2026, 8:50 pm</time> in the UK, marking the start of winter.</p>
+        <p>This year's winter will last 88 days, 23 hours, 35 minutes.</p>
+        <img src="/images/snowflake.gif" alt="" width="500" height="333" fetchpriority="high" />
+      </section>
+      <h3>Click the snowflakes to find new pages about winter</h3>
+      <div class="winter-flakes" >
+        <WinterFlakes />
+      </div>
+</WinterLayout>
