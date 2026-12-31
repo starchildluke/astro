@@ -22,7 +22,7 @@ const isHome = Astro.url.pathname === '/';
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>{metaTitle ? metaTitle : title}</title>
-{albumCover && (<link rel="preload" as="image" href={albumCover} type="image/jpeg" crossorigin>)}
+{albumCover && (<link rel="preload" as="image" href=`/images/albums/full/${albumCover}` type="image/jpeg" crossorigin>)}
 <link rel="stylesheet" type="text/css" href={stylesheetURL ? `/style/${stylesheetURL}` : "/style/style.css"}>
 <link rel="preload" as="font" href="/fonts/DMSerifDisplay-Regular-subset.woff2" type="font/woff2" crossorigin>
 {!isHome && (<link rel="preload" as="font" href="/fonts/NyghtSerif-Light-subset.woff2" type="font/woff2" crossorigin>)}
