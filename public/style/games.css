@@ -377,3 +377,50 @@ label {
 .games-table tr {
 	border-bottom: 2px solid var(--blue-accent);
 }
+
+/* =============================================
+The new editorial style
+=============================================== */
+
+.gameslist {
+	list-style: none;
+	counter-reset: game-item;
+	padding-right: var(--space-lgr);
+	font-family: "Nyght Serif Light", "Times New Roman", Georgia, serif;
+}
+
+.gameslist li {
+	counter-increment: game-item;
+	display: flex;
+	align-items: center;
+	gap: var(--space-lg);
+	margin-bottom: var(--space-lg);
+	font-size: 2rem;
+	line-height: 1.2;
+	padding-bottom: var(--space-lg);
+	border-bottom: 2px solid var(--blue-bg-alt);
+}
+
+.gameslist li::before {
+	content: counter(game-item, decimal-leading-zero) ".";
+	font-size: 1.5rem;
+	color: #be392d;
+	border-radius: 50%;
+	flex-basis: 0 0 3.5ch;
+	width: 3.5ch;
+	height: 3.5ch;
+	align-content: center;
+	font-variant-numeric: tabular-nums;
+}
+
+.gameslist li img {
+	max-width: none;
+}
+
+.game-text {
+	text-align: left;
+}
+
+#console-name {
+	font-size: var(--font-size-lg);
+}

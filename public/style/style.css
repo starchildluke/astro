@@ -442,6 +442,17 @@ img {
 	height: auto;
 }
 
+.review {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 800px;
+}
+
+.review img {
+	width: 100%;
+}
+
 figcaption {
 	font-size: smaller;
 }

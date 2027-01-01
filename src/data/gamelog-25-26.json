@@ -1,0 +1,782 @@
+[
+	{
+		"name": "Dragon Quest Monsters: The Dark Prince",
+		"developer": "Tose",
+		"publisher": "Square Enix",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/dqm-tdp-250px.jpg",
+		"status": "Shelved",
+		"console": "Nintendo Switch",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Dragon Quest VIII",
+		"developer": "Level-5",
+		"publisher": "Square Enix",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/dq-viii-250px.jpg",
+		"status": "Shelved",
+		"console": "Nintendo 3DS",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Dragon Warrior Monsters 2",
+		"developer": "Tose",
+		"publisher": "Square Enix (then Enix)",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/dwm-2-250px.jpeg",
+		"status": "Shelved",
+		"console": "Game Boy Color",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Dragon Quest XI S",
+		"developer": "Square Enix",
+		"publisher": "Square Enix",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/dq-xi-s-250px.jpg",
+		"status": "Shelved",
+		"console": "PS4",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Sonic 3",
+		"developer": "Sega Technical Institute",
+		"publisher": "Sega",
+		"genre": ["Platformer"],
+		"imageURL": "/images/gameslist/sonic-3.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "03/28/2026"
+	},
+	{
+		"name": "Kirby's Dream Land 3",
+		"developer": "HAL Laboratory",
+		"publisher": "Nintendo",
+		"genre": ["Platformer"],
+		"imageURL": "/images/gameslist/kirbys-dream-land-3.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/04/2026"
+	},
+	{
+		"name": "Clair Obscur: Expedition 33",
+		"developer": "Sandfall Interactive",
+		"publisher": "Kepler Interactive",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/clair-obscur-expedition-33.webp",
+		"status": "Shelved",
+		"console": "Steam",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Final Fantasy X",
+		"developer": "Square Enix (then Square)",
+		"publisher": "Square Enix (then Square)",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/final-fantasy-x.webp",
+		"status": "Shelved",
+		"console": "PS2",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Blazblue: Continuum Shift II",
+		"developer": "Arc System Works",
+		"publisher": "Aksys Games",
+		"genre": ["Fighting"],
+		"imageURL": "/images/gameslist/blazblue-continuum-shift-ii-250x250.webp",
+		"status": "Completed",
+		"console": "PSP",
+		"dateBeaten": "1/4/2026"
+	},
+	{
+		"name": "Neo Turf Masters",
+		"developer": "Nazca Corporation",
+		"publisher": "SNK",
+		"genre": ["Sports"],
+		"imageURL": "/images/gameslist/neo-turf-masters-250x250.webp",
+		"status": "Shelved",
+		"console": "Neo Geo",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Marvel Super Heroes vs Street Fighter",
+		"developer": "Capcom",
+		"publisher": "Capcom",
+		"genre": ["Fighting"],
+		"imageURL": "/images/gameslist/marvel-super-heroes-vs-street-fighter-250x250.webp",
+		"status": "Completed",
+		"console": "PS1",
+		"dateBeaten": "1/8/2026"
+	},
+	{
+		"name": "Super Mario Land DX",
+		"developer": "Nintendo (original), toruzz (mod)",
+		"publisher": "Nintendo",
+		"genre": ["Platformer"],
+		"imageURL": "/images/gameslist/super-mario-land-dx-250x250.webp",
+		"status": "Completed",
+		"console": "GBC",
+		"dateBeaten": "01/10/2026"
+	},
+	{
+		"name": "James Bond 007",
+		"developer": "Saffire",
+		"publisher": "Nintendo",
+		"genre": ["Action-adventure"],
+		"imageURL": "/images/gameslist/james-bond-007-250x250.webp",
+		"status": "Completed",
+		"console": "GB",
+		"dateBeaten": "01/27/2026"
+	},
+	{
+		"name": "Bravely Second: End Layer",
+		"developer": "Silicon Studio",
+		"publisher": "Nintendo",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/bravely-second-250x250.webp",
+		"status": "Completed",
+		"console": "Nintendo 3DS",
+		"dateBeaten": "02/18/2026"
+	},
+	{
+		"name": "Golden Sun: Dark Dawn",
+		"developer": "Camelot Software Planning",
+		"publisher": "Nintendo",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/golden-sun-dark-dawn-250x250.webp",
+		"status": "Shelved",
+		"console": "Nintendo DS",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Dragon Quest Builders 2",
+		"developer": "Omega Force and Square Enix",
+		"publisher": "Square Enix",
+		"genre": ["Sandbox"],
+		"imageURL": "/images/gameslist/dragon-quest-builders-2-250x250.webp",
+		"status": "Shelved",
+		"console": "Nintendo Switch",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Pok\u00e9mon FireRed",
+		"developer": "Game Freak",
+		"publisher": "Nintendo",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/pokemon-firered-250x250.webp",
+		"status": "Completed",
+		"console": "Game Boy Advance",
+		"dateBeaten": "03/14/2026"
+	},
+	{
+		"name": "Rayman Legends",
+		"developer": "Ubisoft Montpellier",
+		"publisher": "Ubisoft",
+		"genre": ["Platformer"],
+		"imageURL": "/images/gameslist/rayman-legends-250x250.webp",
+		"status": "Shelved",
+		"console": "PS Vita",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Pok\u00e9mon Heart & Soul",
+		"developer": "Lil Dill",
+		"publisher": "Nintendo",
+		"genre": ["RPG"],
+		"imageURL": "/images/gameslist/pokemon-heart-soul-250x250.webp",
+		"status": "Completed",
+		"console": "GBA",
+		"dateBeaten": "03/13/2026"
+	},
+	{
+		"name": "The Flintstones: King Rock Treasure Island",
+		"developer": "Taito",
+		"publisher": "Taito",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/the-flintstones-king-rock-treasure-island-250x250.webp",
+		"status": "Completed",
+		"console": "GB",
+		"dateBeaten": "03/19/2026"
+	},
+	{
+		"name": "Metal Slug Advance",
+		"developer": "Ignition Entertainment",
+		"publisher": "SNK",
+		"genre": "Shoot 'em up",
+		"imageURL": "/images/gameslist/metal-slug-advance-250x250.webp",
+		"status": "Completed",
+		"console": "GBA",
+		"dateBeaten": "03/21/2026"
+	},
+	{
+		"name": "Wario Blast: Featuring Bomberman!",
+		"developer": "Hudson Soft",
+		"publisher": "Nintendo",
+		"genre": "Maze",
+		"imageURL": "/images/gameslist/wario-blast-250x250.webp",
+		"status": "Completed",
+		"console": "GB",
+		"dateBeaten": "03/23/2026"
+	},
+	{
+		"name": "Pok\u00e9mon Puzzle Challenge",
+		"developer": "Intelligent Systems",
+		"publisher": "Nintendo",
+		"genre": "Puzzle",
+		"imageURL": "/images/gameslist/pokemon-puzzle-challenge-250x250.webp",
+		"status": "Completed",
+		"console": "GBC",
+		"dateBeaten": "03/24/2026"
+	},
+	{
+		"name": "Family Feud",
+		"developer": "Beam Software",
+		"publisher": "GameTek",
+		"genre": "Quiz",
+		"imageURL": "/images/gameslist/family-feud-250x250.webp",
+		"status": "Completed",
+		"console": "NES",
+		"dateBeaten": "03/24/2026"
+	},
+	{
+		"name": "Super Mario World",
+		"developer": "Nintendo",
+		"publisher": "Nintendo",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/super-mario-world-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "03/25/2026"
+	},
+	{
+		"name": "Super Mario Advance 4: Super Mario Bros. 3",
+		"developer": "Nintendo",
+		"publisher": "Nintendo",
+		"genre": ["Platformer"],
+		"imageURL": "/images/gameslist/super-mario-advance-4-super-mario-bros-3.webp",
+		"status": "Completed",
+		"console": "GBA",
+		"dateBeaten": "03/27/2026"
+	},
+	{
+		"name": "Hamtaro: Ham-Hams Unite!",
+		"developer": "Pax Softnica",
+		"publisher": "Nintendo",
+		"genre": "Adventure",
+		"imageURL": "/images/gameslist/hamtaro-ham-hams-unite-250x250.webp",
+		"status": "Completed",
+		"console": "GBC",
+		"dateBeaten": "03/29/2026"
+	},
+	{
+		"name": "Sonic CD",
+		"developer": "Sega",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/sonic-cd-250x250.webp",
+		"status": "Completed",
+		"console": "Sega CD",
+		"dateBeaten": "03/29/2026"
+	},
+	{
+		"name": "Nettou Garou Densetsu 2: Aratanaru Tatakai (Fatal Fury 2)",
+		"developer": "Takara",
+		"publisher": "Takara",
+		"genre": "Fighting",
+		"imageURL": "/images/gameslist/nettou-garou-densetsu-2-aratanaru-tatakai-250x250.webp",
+		"status": "Completed",
+		"console": "GB",
+		"dateBeaten": "03/30/2026"
+	},
+	{
+		"name": "Adventures of Yogi Bear",
+		"developer": "Blue Turtle",
+		"publisher": "Cybersoft/Empire Interactive",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/adventures-of-yogi-bear-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/1/2026"
+	},
+	{
+		"name": "The Death and Return of Superman",
+		"developer": "Blizzard Entertainment",
+		"publisher": "Sunsoft",
+		"genre": ["Beat-em-up", "Shoot-em-up"],
+		"imageURL": "/images/gameslist/the-death-and-return-of-superman-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/1/2026"
+	},
+	{
+		"name": "An Autumn With You",
+		"developer": "leafthief",
+		"publisher": "leafthief",
+		"genre": "Adventure",
+		"imageURL": "/images/gameslist/an-autumn-with-you-250x250.gif",
+		"status": "Completed",
+		"console": "GB",
+		"dateBeaten": "04/02/2026"
+	},
+	{
+		"name": "Spider-Man and Venom: Maximum Carnage",
+		"developer": "Software Creations",
+		"publisher": "Acclaim Entertainment",
+		"genre": "Beat-em-up",
+		"imageURL": "/images/gameslist/spider-man-venom-maximum-carnage-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/04/2026"
+	},
+	{
+		"name": "Sonic Blast Man II",
+		"developer": "ITL",
+		"publisher": "Taito",
+		"genre": "Beat-em-up",
+		"imageURL": "/images/gameslist/sonic-blast-man-ii-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/05/2026"
+	},
+	{
+		"name": "Pokémon Puzzle League",
+		"developer": "Nintendo",
+		"publisher": "Nintendo",
+		"genre": "Puzzle",
+		"imageURL": "/images/gameslist/pokemon-puzzle-league-250x250.webp",
+		"status": "Completed",
+		"console": "N64",
+		"dateBeaten": "04/06/2026"
+	},
+	{
+		"name": "Power Blade",
+		"developer": "Natsume",
+		"publisher": "Taito",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/power-blade-250x250.gif",
+		"status": "Completed",
+		"console": "NES",
+		"dateBeaten": "04/07/2026"
+	},
+	{
+		"name": "Pokémon Kalos Crystal",
+		"developer": "Azure Keys",
+		"publisher": "Azure Keys",
+		"genre": "RPG",
+		"imageURL": "/images/gameslist/pokemon-kalos-crystal-250x250.png",
+		"status": "Completed",
+		"console": "GBC",
+		"dateBeaten": "04/07/2026"
+	},
+	{
+		"name": "Sonic & Knuckles",
+		"developer": "Sega",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/sonic-knuckles-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "04/09/2026"
+	},
+	{
+		"name": "Power Blade 2",
+		"developer": "Natsume",
+		"publisher": "Taito",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/power-blade-2-250x250.gif",
+		"status": "Completed",
+		"console": "NES",
+		"dateBeaten": "04/09/2026"
+	},
+	{
+		"name": "Shatterhand",
+		"developer": "Natsume",
+		"publisher": "Jaleco",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/shatterhand-250x250.png",
+		"status": "Completed",
+		"console": "NES",
+		"dateBeaten": "04/10/2026"
+	},
+	{
+		"name": "Chip 'N Dale Rescue Rangers",
+		"developer": "Capcom",
+		"publisher": "Capcom",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/chip-n-dale-rescue-rangers-250x250.webp",
+		"status": "Completed",
+		"console": "NES",
+		"dateBeaten": "04/10/2026"
+	},
+	{
+		"name": "Kirby Super Star",
+		"developer": "HAL Laboratory",
+		"publisher": "Nintendo",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/kirby-super-star-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/12/2026"
+	},
+	{
+		"name": "Ristar",
+		"developer": "Sega",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/ristar-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "04/12/2026"
+	},
+	{
+		"name": "Michael Jackson's Moonwalker",
+		"developer": "Sega",
+		"publisher": "Sega",
+		"genre": ["Beat-em-up", "Platformer"],
+		"imageURL": "/images/gameslist/michael-jackson-moonwalker-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "04/15/2026"
+	},
+	{
+		"name": "Venom/Spider-Man: Separation Anxiety",
+		"developer": "Software Creations",
+		"publisher": "Acclaim Entertainment",
+		"genre": ["Beat-em-up", "Platformer"],
+		"imageURL": "/images/gameslist/venom-spider-man-separation-anxiety-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/16/2026"
+	},
+	{
+		"name": "Aaahh!!! Real Monsters",
+		"developer": "Realtime Associates",
+		"publisher": "Viacom New Media",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/aaahh-real-monsters-250x250.webp",
+		"status": "Completed",
+		"console": "Mega Drive/Genesis",
+		"dateBeaten": "04/21/2026"
+	},
+	{
+		"name": "X-Men: Mutant Apocalypse",
+		"developer": "Capcom",
+		"publisher": "Capcom",
+		"genre": ["Beat-em-up", "Platformer"],
+		"imageURL": "/images/gameslist/x-men-mutant-apocalypse-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "04/23/2026"
+	},
+	{
+		"name": "Dragon Warrior 1 & 2",
+		"developer": "Tose",
+		"publisher": "Enix",
+		"genre": "RPG",
+		"imageURL": "/images/gameslist/dragon-warrior-i-ii-250x250.webp",
+		"status": "Completed",
+		"console": "GBC",
+		"dateBeaten": "04/30/2026"
+	},
+	{
+		"name": "The Amazing Spider-Man: Lethal Foes",
+		"developer": "Argent",
+		"publisher": "Epoch",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/the-amazing-spider-man-lethal-foes-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "05/04/2026"
+	},
+	{
+		"name": "The Punisher",
+		"developer": "Capcom",
+		"publisher": "Capcom",
+		"genre": "Beat-em-up",
+		"imageURL": "/images/gameslist/the-punisher-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "05/06/2026"
+	},
+	{
+		"name": "The Jetsons: Cogswell's Caper",
+		"developer": "Natsume",
+		"publisher": "Taito",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/the-jetsons-cogswells-caper-250x250.webp",
+		"status": "Completed",
+		"console": "NES",
+		"dateBeaten": "05/08/2026"
+	},
+	{
+		"name": "Valis",
+		"developer": "Telenet Japan",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/valis-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "05/10/2026"
+	},
+	{
+		"name": "Pocket Fighter",
+		"developer": "Capcom",
+		"publisher": "Capcom",
+		"genre": "Fighting",
+		"imageURL": "/images/gameslist/pocket-fighter-250x250.webp",
+		"status": "Completed",
+		"console": "PS1",
+		"dateBeaten": "05/18/2026"
+	},
+	{
+		"name": "Dragon Fighter",
+		"developer": "Natsume",
+		"publisher": "Towa Chiki",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/dragon-fighter-250x250.webp",
+		"status": "Completed",
+		"console": "NES",
+		"dateBeaten": "05/18/2026"
+	},
+	{
+		"name": "Demolition Man",
+		"developer": "Alexandria Inc",
+		"publisher": "Acclaim Entertainment",
+		"genre": ["Shoot-em-up", "Platformer"],
+		"imageURL": "/images/gameslist/demolition-man-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "05/19/2026"
+	},
+	{
+		"name": "Avenging Spirit",
+		"developer": "Jaleco",
+		"publisher": "Jaleco",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/avenging-spirit-250x250.webp",
+		"status": "Completed",
+		"console": "Game Boy",
+		"dateBeaten": "05/23/2026"
+	},
+	{
+		"name": "Jurassic Park",
+		"developer": "Sega",
+		"publisher": "Sega",
+		"genre": "Shoot-em-up",
+		"imageURL": "/images/gameslist/jurassic-park-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "05/23/2026"
+	},
+	{
+		"name": "Donald in Maui Mallard",
+		"developer": "Disney Software",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/donald-in-maui-mallard-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "05/25/2026"
+	},
+	{
+		"name": "Valis III",
+		"developer": "Telenet Japan",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/valis-iii-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "05/26/2026"
+	},
+	{
+		"name": "Rushing Beat",
+		"developer": "Jaleco",
+		"publisher": "Jaleco",
+		"genre": "Beat-em-up",
+		"imageURL": "/images/gameslist/rushing-beat-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "05/27/2026"
+	},
+	{
+		"name": "Tale Spin",
+		"developer": "Capcom",
+		"publisher": "Capcom",
+		"genre": "Shoot-em-up",
+		"imageURL": "/images/gameslist/tale-spin-250x250.webp",
+		"status": "Completed",
+		"console": "Game Boy",
+		"dateBeaten": "06/02/2026"
+	},
+	{
+		"name": "Dyna Gear",
+		"developer": "Scarab",
+		"publisher": "Sammy",
+		"genre": "Run and gun",
+		"imageURL": "/images/gameslist/dyna-gear-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "06/03/2026"
+	},
+	{
+		"name": "X-Men 2: Clone Wars",
+		"developer": "Headgames",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/x-men-2-clone-wars-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "06/03/2026"
+	},
+	{
+		"name": "Super Valis IV",
+		"developer": "Telenet Japan",
+		"publisher": "Sega",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/super-valis-iv-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "06/07/2026"
+	},
+	{
+		"name": "Metal Slug",
+		"developer": "Nazca Corporation",
+		"publisher": "SNK",
+		"genre": "Run and gun",
+		"imageURL": "/images/gameslist/metal-slug-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "06/07/2026"
+	},
+	{
+		"name": "Metal Slug 2",
+		"developer": "SNK",
+		"publisher": "SNK",
+		"genre": "Run and gun",
+		"imageURL": "/images/gameslist/metal-slug-2-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "06/08/2026"
+	},
+	{
+		"name": "Gargoyles",
+		"developer": "Disney Software",
+		"publisher": "Buena Vista Games",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/gargoyles-250x250.webp",
+		"status": "Completed",
+		"console": "Sega Mega Drive/Genesis",
+		"dateBeaten": "06/09/2026"
+	},
+	{
+		"name": "Metal Slug 3",
+		"developer": "SNK",
+		"publisher": "SNK",
+		"genre": "Run and gun",
+		"imageURL": "/images/gameslist/metal-slug-3-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "06/09/2026"
+	},
+	{
+		"name": "Metal Slug 4",
+		"developer": "SNK",
+		"publisher": "SNK",
+		"genre": "Run and gun",
+		"imageURL": "/images/gameslist/metal-slug-4-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "06/10/2026"
+	},
+	{
+		"name": "Metal Slug 5",
+		"developer": "SNK",
+		"publisher": "SNK",
+		"genre": "Run and gun",
+		"imageURL": "/images/gameslist/metal-slug-5-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "06/11/2026"
+	},
+	{
+		"name": "Metal Slug X",
+		"developer": "SNK",
+		"publisher": "SNK",
+		"genre": "Run and gun",
+		"imageURL": "/images/gameslist/metal-slug-x-250x250.webp",
+		"status": "Completed",
+		"console": "Arcade",
+		"dateBeaten": "06/13/2026"
+	},
+	{
+		"name": "Mega Man X",
+		"developer": "Capcom",
+		"publisher": "Capcom",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/mega-man-x-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "06/21/2026"
+	},
+	{
+		"name": "Tobal No. 1",
+		"developer": "DreamFactory",
+		"publisher": "Square Enix (then Square)",
+		"genre": "Fighting",
+		"imageURL": "/images/gameslist/tobal-no-1-250x250.webp",
+		"status": "Completed",
+		"console": "PS1",
+		"dateBeaten": "06/22/2026"
+	},
+	{
+		"name": "Phalanx",
+		"developer": "Kemco",
+		"publisher": "Kemco",
+		"genre": "Shoot-em-up",
+		"imageURL": "/images/gameslist/phalanx-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "06/22/2026"
+	},
+	{
+		"name": "Final Fantasy XII",
+		"developer": "Square Enix",
+		"publisher": "Square Enix",
+		"genre": "RPG",
+		"imageURL": "/images/gameslist/final-fantasy-xii-250x250.webp",
+		"status": "Shelved",
+		"console": "Nintendo Switch",
+		"dateBeaten": ""
+	},
+	{
+		"name": "Star Fox",
+		"developer": "Nintendo",
+		"publisher": "Nintendo",
+		"genre": "Rail shooter",
+		"imageURL": "/images/gameslist/star-fox-250x250.webp",
+		"status": "Completed",
+		"console": "SNES",
+		"dateBeaten": "07/02/2026"
+	},
+	{
+		"name": "Walfie's Nonograms",
+		"developer": "Walfie",
+		"publisher": "Walfie",
+		"genre": "Puzzle",
+		"imageURL": "/images/gameslist/walfies-nonograms-250x250.webp",
+		"status": "Completed",
+		"console": "Game Boy Color",
+		"dateBeaten": "07/18/2026"
+	},
+	{
+		"name": "Super Mario Land 2: 6 Golden Coins",
+		"developer": "Nintendo",
+		"publisher": "Nintendo",
+		"genre": "Platformer",
+		"imageURL": "/images/gameslist/super-mario-land-2-six-golden-coins-250x250.webp",
+		"status": "Completed",
+		"console": "Game Boy",
+		"dateBeaten": "08/26/2026"
+	}
+]

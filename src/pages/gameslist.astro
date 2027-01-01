@@ -19,6 +19,15 @@ function checkArray(jsonVal) {
 	return Array.isArray(jsonVal) ? jsonVal.join(', ') : jsonVal
 };
 
+function checkBackloggd(backloggdURL, gameName) {
+	if (backloggdURL) {
+		return `<a href=${backloggdURL}>${gameName}</a>`;
+	} else {
+		return `${gameName}`;
+	}
+	
+};
+
 ---
 
 <style>
@@ -36,10 +45,8 @@ function checkArray(jsonVal) {
 		<div class="games-meta">
 			<h1>{title}</h1>
 			<p>{description}</p>
-			<p>This only shows games I've rated 3.5 stars or more on Backloggd.</p>
-			<p>A comprehensive list can be found on <a href="https://backloggd.com/u/starchildluke/">my Backloggd profile.</a></p>
-			<p>Some screenshot(s) via <a href="https://www.mobygames.com">MobyGames</a>.</p>
-			<p>Here's my gameslist from <a href="/posts/16-games-completed-2025/">2025</a></p>
+			<p>To save space, this list only shows games I've rated 3.5 stars or more on <a href="https://backloggd.com/u/starchildluke/">Backloggd</a>.</p>
+			<p>Here's my gameslist from <a href="/posts/16-games-completed-2025/">2025</a>. 2026 coming soon!</p>
 		</div>
 		<div class="games-meta-container">
 			<div class="games-meta">
@@ -58,80 +65,33 @@ function checkArray(jsonVal) {
 					</button>
 				</div>
 			</div>
-			<div class="games-meta">
-				<p id="filter-text">View by</p>
-			  <label>
-			    <input type="radio" name="view-mode" value="grid" autocomplete="off" checked /> Grid
-			  </label>
-			  <label>
-			    <input type="radio" name="view-mode" value="table" autocomplete="off" /> Table
-			  </label>
-			</div>
 		</div>
-		<h2>2026</h2>
-		<div class="games-grid" data-layout="grid">
-          {gamelogFilter.map((game, i) => (
-          <div class="data" id={game.status.replace(' ', '-').toLowerCase()} data-type="grid">
-          	<div class="games-img__section">
-          	<div class="games-img">
-          		{i < 4 ?
-          			<img src={game.imageURL || '/images/gameslist/coming-soon.webp'} width="200" height="200" alt=`cover art for ${game.name} for the ${game.console}` fetchpriority="high"> :
-          			<img src={game.imageURL || '/images/gameslist/coming-soon.webp'} width="200" height="200" alt=`cover art for ${game.name} for the ${game.console}` loading="lazy">
-          		}
-          	</div>
+		<h2>{currentYear}</h2>
+		<p>Coming soon!</p>
+		<div class="gameslist">
+			<ol>
+			  {gamelogFilter.map((game, i) => (
+          		<li class="game-data" id={game.status.replace(' ', '-').toLowerCase()}>
+      				<div>
+		          		{i < 4 ?
+		          			<img src={game.imageURL || '/images/gameslist/coming-soon.webp'} width="100" height="100" alt=`cover art for ${game.name} for the ${game.console}` fetchpriority="high"> :
+		          			<img src={game.imageURL || '/images/gameslist/coming-soon.webp'} width="100" height="100" alt=`cover art for ${game.name} for the ${game.console}` loading="lazy">
+		          		}
+		          	</div>
+          	<div class="game-text">
+	          	<p><Fragment set:html={checkBackloggd(game.backloggdURL, game.name)} /></p>
+	          	<p id="console-name">{game.console}</p>
           </div>
-          	<div class="games-text">
-	          	<p class="game-name">{game.name} ({game.console})</p>
-          </div>
-          </div>
+          </li>
           ))}
+			</ol>
           </div>
-	  		<div data-layout="table" style="display:none;">
-	  				<table class="games-table">
-	  					<thead>
-	  						<tr>
-	  							<th>Title</th>
-	  							<th>Console</th>
-	  							<th>Developer</th>
-	  							<th>Publisher</th>
-	  							<th>Genre</th>
-	  							<th>Status</th>
-	  						</tr>
-	  					</thead>
-	  					<tbody>
-	  						{gamelogFilter.map((game) => (
-	  							<tr id={game.status.replace(' ', '-').toLowerCase()} data-type="table">
-		  							<td><strong>{game.name}</strong></td>
-		  							<td>{game.console}</td>
-		  							<td>{checkArray(game.developer)}</td>
-		  							<td>{game.publisher}</td>
-		  							<td>{checkArray(game.genre)}</td>
-		  							<td><strong>{game.status}</strong></td>
-		  						</tr>
-	  						))}
-	  						</tbody>
-	  					</table>
-	  		</div>
       </main>
 		<GameSD />
 		<script>
-			const gridSection = document.querySelector('[data-layout="grid"]');
-			const tableSection = document.querySelector('[data-layout="table"]');
-			const radioButtons = document.querySelectorAll('input[name="view-mode"]');
 			const buttons = document.querySelectorAll('.games-filter');
 			const games = document.querySelectorAll('#playing, #actually-playing, #completed');
-
-			radioButtons.forEach(radio => {
-			    radio.addEventListener('change', (e) => {
-			      if (e.target.value === 'grid') {
-			        gridSection.style.display = 'grid';
-			        tableSection.style.display = 'none';
-			      } else if (e.target.value === 'table') {
-			        gridSection.style.display = 'none';
-			        tableSection.style.display = 'table';
-			      }
-			    });
-			  });
+			const playingGroup = new Set(['playing', 'actually-playing', 'completed']);
 
 			buttons.forEach(button => {
 			  button.addEventListener('click', () => {
@@ -139,16 +99,12 @@ function checkArray(jsonVal) {
 
 			    games.forEach(game => {
 			      const category = game.getAttribute('id');
-			      const tableAttr = game.getAttribute('class');
-
-			      if (filter === "clear" && game.dataset.type === 'grid' || game.dataset.type === 'grid' && filter === category ) {
-			        game.style.display = 'block';
-			      }
-			      else if (filter === "clear" || game.dataset.type === 'table' && filter === category) {
-			        game.style.display = 'table-row';
-			      }
-			      else {
-			        game.style.display = 'none';
+			      if (filter === 'clear') {
+			        game.style.display = '';
+			      } else if (filter === 'playing') {
+			        game.style.display = playingGroup.has(category) ? '' : 'none';
+			      } else {
+			        game.style.display = filter === category ? '' : 'none';
 			      }
 			    });
 			  });
