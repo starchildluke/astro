@@ -17,7 +17,7 @@ tags:
 		color: #fafafa;
 	}
 
-	a, strong {
+	a, strong, .h2__home {
 		color: #f7d7ff
 	}
 

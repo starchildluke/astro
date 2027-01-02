@@ -15,16 +15,22 @@ import boxd_2018 from '../data/2018_letterboxd_diary.json';
 
 // METADATA VARIABLES
 
-let title = 'My Letterboxd Diaries';
-let description = 'All the movies I\'ve watched and logged since my Letterboxd account started (excluding historic logs)';
+let title = 'My Movie Diaries';
+let description = "a record of the movies that I've logged since 2018";
 
 ---
 <Layout title={title} description={description}>
         <h1>{title}</h1>
-        <p>This page is dedicated to all the films I've watched since 2018. It shows their genres, their year of release, my rating, and when I watched them. I thought it'd be cool to display this data on the site for readers to see and get an idea of my taste in movies. Plus, it's a fun way for me to look back on all the films I've enjoyed (and not enjoyed) over the years.</p>
+        <p>This page is {description}. It shows their genres, their year of release, my rating, and when I watched them. I thought it'd be cool to display this data on the site for readers to see and get an idea of my taste in movies. Plus, it's a fun way for me to look back on all the films I've seen over the years.</p>
+        <p>(<em>Please note: from 2027, I will be recording all my film watching on <a href="https://www.millimetre.app/user/lukealexdavis">Millimetre</a> as Letterboxd got sold to The New York Times and I hate them. The account will remain open for the time being but that may change.</em>)</p>
+        <h2 id="2027">2027</h2>
+        <p>Coming soon...</p>
         <h2 id="2026">2026</h2>
+        <details>
+        <summary>Reveal 2026 table</summary>
         <Letterboxd boxdYear={boxd_2026} />
-        <h2 id="2024">2025</h2>
+        </details>        
+        <h2 id="2025">2025</h2>
         <details>
         <summary>Reveal 2025 table</summary>
         <Letterboxd boxdYear={boxd_2025} />
